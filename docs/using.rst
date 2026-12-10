@@ -37,7 +37,7 @@ Subclassing PageTemplates
 Lets say we want to alter page templates such that keyword arguments
 appear as top level items in the namespace. We can subclass
 :class:`~.PageTemplate` and alter the default behavior of
-:meth:`~.pt_getContext()` to add them in:
+:meth:`~.pt_getContext` to add them in:
 
 .. testcode::
 
